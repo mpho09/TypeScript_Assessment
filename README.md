@@ -53,3 +53,4 @@ npm run dev         # app renders without type errors
    what a generic is and why it beats `any`; and how the `never` exhaustiveness
    check protects you when a union grows.
 # TypeScript_Assessment
+# TypeScript_Assessment
