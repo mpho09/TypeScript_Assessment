@@ -35,10 +35,10 @@ export { inferredScore, frozenScore };
 export const moduleScores: number[] = [88, 73, 95, 60];
 
 // TODO: type so that mutation is rejected
-export const FIXED_WEIGHTS: number[] = [0.2, 0.3, 0.5];
+export const FIXED_WEIGHTS: readonly number[] = [0.2, 0.3, 0.5];
 
 // This MUST error once FIXED_WEIGHTS is readonly. Keep the directive.
-// // @ts-expect-error cannot push onto a readonly array
+// @ts-expect-error cannot push onto a readonly array
 FIXED_WEIGHTS.push(0.1);
 
 /* ---- 1d. Tuples ----

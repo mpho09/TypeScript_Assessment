@@ -11,11 +11,16 @@
  * ============================================================ */
 
 // BUG: maps a student name (string) to their final mark (number).
-export function buildReport(names: any, marks: any): any {
-  const report: any = {};
+export function buildReport(
+  names: string[],
+  marks: number[]
+): Record<string, number> {
+  const report: Record<string, number> = {};
+
   for (let i = 0; i < names.length; i++) {
     report[names[i]] = marks[i];
   }
+
   return report;
 }
 
